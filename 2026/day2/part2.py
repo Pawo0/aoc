@@ -1,4 +1,5 @@
 from collections import defaultdict, Counter
+from pathlib import Path
 
 colors = ["r","o","y","g","b","v"]
 colors_len = len(colors)
@@ -12,7 +13,7 @@ def count_jump(last, step):
         return len(colors) - (colors_dict[last] - colors_dict[step])
 
 
-with open("day2/input.txt") as f:
+with open(Path(__file__).parent / "input.txt") as f:
     path = f.read().strip()
 
 rest = len(path)

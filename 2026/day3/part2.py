@@ -1,6 +1,7 @@
-grid = []
+from pathlib import Path
 
-with open("day3/input.txt") as f:
+grid = []
+with open(Path(__file__).parent / "input.txt") as f:
     lines = f.read().strip()
     for line in lines.split("\n"):
         grid.append(list(line))

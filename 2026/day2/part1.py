@@ -1,7 +1,10 @@
+from pathlib import Path
+
 colors = ["r","o","y","g","b","v"]
 colors_dict = { x:(i+1) for i, x in enumerate(colors)}
 
-with open("day2/input.txt") as f:
+
+with open(Path(__file__).parent / "input.txt") as f:
     path = f.read().strip()
 
     last = colors[0]

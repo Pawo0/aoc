@@ -1,6 +1,6 @@
+from pathlib import Path
 
-
-with open("day4/input.txt") as f:
+with open(Path(__file__).parent / "input.txt") as f:
     lines = f.read().strip()
 
 
